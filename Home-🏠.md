@@ -1,5 +1,3 @@
-# Home 🏠
-
 Welcome to the Periodic Table App Wiki! This project is an interactive periodic table of elements, built using Vue 3. It provides a rich user experience with reactive components and state management.
 
 ## Key Features 🌟
