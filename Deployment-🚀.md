@@ -1,5 +1,3 @@
-# Deployment 🚀
-
 The app is deployed to GitHub Pages using GitHub Actions. The deployment process is automated and runs on every push to the main branch.
 
 ## GitHub Actions Workflow
