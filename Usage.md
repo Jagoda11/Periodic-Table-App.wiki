@@ -2,8 +2,9 @@
 
 ## Running the App 🚀
 
-**To start the app locally,run**:
- ```bash
+**To start the app locally, run**:
+
+    ```bash
     npm run dev
     ```
 
