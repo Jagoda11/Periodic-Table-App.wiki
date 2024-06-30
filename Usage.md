@@ -3,9 +3,10 @@
 ## Running the App 🚀
 
 **To start the app locally, run**: 
-    ```bash
+
+    ````bash
     npm run dev
-    ```
+    ````
 
 These steps will set up the project on your local machine and start the development server.
 
